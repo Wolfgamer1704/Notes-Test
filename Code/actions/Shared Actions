@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='12.0' maintenanceversion='2.2'
+ replicaid='C1258EB400484E5D'>
+<noteinfo noteid='3ca' unid='DDCB127F3F6420DAC1258EC2004B0BBF' sequence='2'>
+<created><datetime>20261203T143942,07+01</datetime></created>
+<modified><datetime>20261203T143942,13+01</datetime></modified>
+<revised><datetime>20261203T143942,12+01</datetime></revised>
+<lastaccessed><datetime>20261203T143942,12+01</datetime></lastaccessed>
+<addedtofile><datetime>20261203T143942,09+01</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
+<wassignedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></wassignedby>
+<item name='$Flags'><text>34yQC</text></item>
+<item name='$TITLE'><text>$ACTIONS</text></item>
+<item name='$Body' sign='true' seal='true'>
+<rawitemdata type='1'>
+gv9GAAIAAAAAAAAAAACgBQAAoAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAKYsAAAAAAIATm9ybWFsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+gQKDBAIAhf8IAAEAAAo=
+</rawitemdata></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRw/AAAAAQABAAAAAQAAAAEAAAAAAAAACAACAHn/bAABAPDw8AABAAAAAAAJAAAAAAABAPDw8AAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAQAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAC+/x4AAAABAAAAnwEBAAcAAAABAAAAaW5pdGlhbAA=
+</rawitemdata></item>
+<item name='$DesignerVersion'><text>8.5.3</text></item></note>
+
