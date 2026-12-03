@@ -1,0 +1,35 @@
+'++LotusScript Development Environment:2:5:(Options):0:74
+%REM
+	Library test_git
+	Created Dec 3, 2026 by Nico Zehnpfennig/bau/nesselergruenzig
+	Description: Comments for Library
+%END REM
+Option Public
+Option Declare
+
+
+
+'++LotusScript Development Environment:2:5:(Forward):0:1
+Declare Function test_git_lib_one
+
+'++LotusScript Development Environment:2:5:(Declarations):0:2
+
+'++LotusScript Development Environment:2:1:test_git_lib_one:5:8
+%REM
+	Function test_git_lib_one
+	Description: Comments for Function
+%END REM
+Function test_git_lib_one
+On Error GoTo ErrHandeler
+	Dim prefixFunc As String
+	prefixFunc = "[???." + CStr(GetThreadInfo(1)) + "] "
+
+
+
+Ende:
+		'MsgBox "End"
+		Exit Function
+ErrHandeler:
+	Print prefixFunc + "Fehler " & Err & ": " & Error$ & " in Zeile " & Erl    
+	Resume Ende 
+End Function
