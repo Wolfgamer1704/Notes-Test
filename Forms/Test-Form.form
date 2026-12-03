@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='12.0' maintenanceversion='2.2'
+ replicaid='C1258EB400484E5D'>
+<noteinfo noteid='21a' unid='5A9C5C931A0FA444C1258EC20036C1C3' sequence='14'>
+<created><datetime>20261203T105805,47+01</datetime></created>
+<modified><datetime>20261203T105829,47+01</datetime></modified>
+<revised><datetime>20261203T105829,46+01</datetime></revised>
+<lastaccessed><datetime>20261203T105829,46+01</datetime></lastaccessed>
+<addedtofile><datetime>20261203T105805,67+01</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
+<wassignedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></wassignedby>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>Test-Form</text></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text/></item>
+<item name='$DesignerVersion'><text>8.5.3</text></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>Test-Form</text></item>
+<item name='field1_test' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><text>field1_test</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAABAAAAAJSHAAAAAAAAAAAAAAAAAQAAAAQAAACDBAEAhf8hAAEAAApIYWxsb28gZGll
+cyBpc3R6IGVpbiB0ZXN0AIECgwQBAIX/CAABAAAK3QYAAIr//v9QAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAeAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AACK/zAAigAABQAwAgAAAAAAAAIBAAAKAAAAAAAAAAALAAAAAABmaWVsZDFfdGVzdABiDgEAhAAA
+AAAAAAAAAN4GAACK/4X/CAABAAAK
+</rawitemdata></item></note>
+
