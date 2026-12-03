@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="filter" maintenanceversion="2.2" replicaid="C1258EB400484E5D" version="12.0">
-<noteinfo noteid="3d6" sequence="3" unid="25DB965C09E3A32CC1258EC2004B1FF2">
-<created><datetime>20261203T144033,78+01</datetime></created>
-<modified><datetime>20261203T144036,41+01</datetime></modified>
-<revised><datetime>20261203T144036,40+01</datetime></revised>
-<lastaccessed><datetime>20261203T144036,40+01</datetime></lastaccessed>
-<addedtofile><datetime>20261203T144033,79+01</datetime></addedtofile></noteinfo>
+<noteinfo noteid="37a" sequence="3" unid="0B8EB0CEB6883803C1258EC200442019">
+<created><datetime>20261203T132406,65+01</datetime></created>
+<modified><datetime>20261203T132411,98+01</datetime></modified>
+<revised><datetime>20261203T132411,97+01</datetime></revised>
+<lastaccessed><datetime>20261203T132411,97+01</datetime></lastaccessed>
+<addedtofile><datetime>20261203T132406,66+01</datetime></addedtofile></noteinfo>
 <updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
 <wassignedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></wassignedby>
 <item name="$TITLE" sign="true"><text>test_git</text></item>
