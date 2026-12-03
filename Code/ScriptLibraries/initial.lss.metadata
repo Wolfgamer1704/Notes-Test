@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="filter" maintenanceversion="2.2" replicaid="C1258EB400484E5D" version="12.0">
+<noteinfo noteid="1b6" sequence="3" unid="8E0A042014828A0CC1258EB4004CDDD5">
+<created><datetime>20261119T145935,25+01</datetime></created>
+<modified><datetime>20261119T145939,84+01</datetime></modified>
+<revised><datetime>20261119T145939,83+01</datetime></revised>
+<lastaccessed><datetime>20261119T145939,83+01</datetime></lastaccessed>
+<addedtofile><datetime>20261119T145935,28+01</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
+<wassignedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></wassignedby>
+<item name="$TITLE" sign="true"><text>initial</text></item>
+<item name="$Flags"><text>s34Q</text></item>
+<item name="$PublicAccess" sign="true"><text>1</text></item>
+<item name="$DesignerVersion"><text>8.5.3</text></item>
+
+</note>

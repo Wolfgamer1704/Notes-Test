@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note default='true' class='view' xmlns='http://www.lotus.com/dxl' version='12.0'
+ maintenanceversion='2.2' replicaid='C1258EB400484E5D'>
+<noteinfo noteid='11a' unid='E37A8F4DB0218C06C1258EB400484E65' sequence='1'>
+<created><datetime>20261119T140946,61+01</datetime></created>
+<modified><datetime>20261119T140946,63+01</datetime></modified>
+<revised><datetime>20261119T140946,62+01</datetime></revised>
+<lastaccessed><datetime>20261119T140946,62+01</datetime></lastaccessed>
+<addedtofile><datetime>20261119T140946,62+01</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
+<item name='$TITLE'><text/></item>
+<item name='$Formula' summary='true'><formula compiled='true'>
+HAAFAA4ACgABAAQAJCQkJAQABAAAAAgAZgADAA==
+</formula></item>
+<item name='$FormulaClass'><text>1</text></item></note>
+

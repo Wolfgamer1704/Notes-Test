@@ -1,0 +1,76 @@
+'++LotusScript Development Environment:2:5:(Options):0:74
+%REM
+	Library Claude_Test
+	Created Nov 19, 2026
+	Description: Kleine Test-Library für die Aufgaben-DB (Claude.nsf). Dient dazu, den Weg
+	Datei -> Sync -> Notes mit einer Textdatei zu testen (git-pull-Simulation).
+%END REM
+Option Public
+Option Declare
+
+'++LotusScript Development Environment:2:5:(Forward):0:1
+Declare Function isOverdue(dueDate As Variant, status As String) As Boolean
+Declare Function describeTask(doc As NotesDocument) As String
+
+'++LotusScript Development Environment:2:5:(Declarations):0:2
+
+'++LotusScript Development Environment:2:1:isOverdue:9:8
+
+
+%REM
+	Function isOverdue
+	Description: Prüft, ob eine Aufgabe überfällig ist.
+	Überfällig heißt: Fälligkeitsdatum liegt vor heute und der Status ist nicht "Erledigt".
+	Ohne gültiges Datum gibt die Function False zurück.
+%END REM
+Function isOverdue(dueDate As Variant, status As String) As Boolean
+On Error GoTo ErrHandler
+	isOverdue = False
+	If status = "Erledigt" Then Exit Function
+	If Not IsDate(dueDate) Then Exit Function
+	isOverdue = (CDat(dueDate) < Today)
+	
+Ende:
+	Exit Function
+ErrHandler:
+	Print "[isOverdue] Fehler " & Err & ": " & Error$ & " in Zeile " & Erl
+	Resume Ende
+End Function
+
+'++LotusScript Development Environment:2:1:describeTask:9:8
+
+
+%REM
+	Function describeTask
+	Description: Liefert eine einzeilige Beschreibung eines Aufgaben-Dokuments
+	im Format: Titel (Status, fällig am TT.MM.JJJJ) - ggf. mit Zusatz " - ÜBERFÄLLIG".
+	Felder: titel, status, faellig. Fehlt das Datum, steht "kein Termin" im Text.
+%END REM
+Function describeTask(doc As NotesDocument) As String
+On Error GoTo ErrHandler
+	Dim taskTitle As String 'Wert des Feldes "titel"
+	Dim taskStatus As String 'Wert des Feldes "status"
+	Dim dueText As String 'Fälligkeitsdatum als Text
+	Dim dueValue As Variant 'Wert des Feldes "faellig"
+	
+	taskTitle = doc.GetItemValue("titel")(0)
+	taskStatus = doc.GetItemValue("status")(0)
+	dueValue = doc.GetItemValue("faellig")(0)
+	If IsDate(dueValue) Then
+		dueText = "fällig am " & Format$(dueValue, "dd.mm.yyyy")
+	Else
+		dueText = "kein Termin"
+	End If
+	
+	describeTask = taskTitle & " (" & taskStatus & ", " & dueText & ")"
+	If isOverdue(dueValue, taskStatus) Then
+		describeTask = describeTask & " - ÜBERFÄLLIG"
+	End If
+	
+Ende:
+	Exit Function
+ErrHandler:
+	Print "[describeTask] Fehler " & Err & ": " & Error$ & " in Zeile " & Erl
+	describeTask = ""
+	Resume Ende
+End Function

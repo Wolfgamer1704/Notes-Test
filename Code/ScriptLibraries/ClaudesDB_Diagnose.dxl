@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<database xmlns='http://www.lotus.com/dxl' version='12.0' maintenanceversion='2.2' title='Claude'>
+
+<!-- ===================== AGENT: Diagnose ===================== -->
+<agent name='Diagnose' publicaccess='false' designerversion='8.5.3'>
+<trigger type='actionsmenu'/>
+<documentset type='all'/>
+<code event='options'><lotusscript><![CDATA[Option Public
+Option Declare]]></lotusscript></code>
+<code event='initialize'><lotusscript><![CDATA[Sub Initialize
+	On Error GoTo ErrHandler
+	Dim session As New NotesSession
+	Dim stream As NotesStream 'Info-Datei Notes_Info.txt
+	Dim outDir As String 'Zielordner (mit Backslash am Ende), hier bei Bedarf anpassen
+	Dim programDir As String 'Notes-Programmordner
+	Dim dataDir As String 'Notes-Datenordner
+	Dim candidates(4) As String 'Mögliche Fundorte der Datei xmldtd.dtd
+	Dim dtdPath As String 'Gefundener Pfad zur xmldtd.dtd
+	Dim logPath As String 'Pfad zum Eclipse-Log von Designer
+	Dim fileName As String 'Laufvariable für Dir$
+	Dim copyErr As Long 'Fehlernummer beim Kopieren
+	Dim i As Integer
+	
+	outDir = "C:\Temp\"
+	
+	Set stream = session.CreateStream()
+	If Not stream.Open(outDir & "Notes_Info.txt", "UTF-8") Then
+		MsgBox "Info-Datei konnte nicht angelegt werden in: " & outDir
+		Exit Sub
+	End If
+	Call stream.Truncate
+	
+	'--- Allgemeine Angaben ---
+	programDir = session.GetEnvironmentString("NotesProgram", True)
+	dataDir = session.GetEnvironmentString("Directory", True)
+	If programDir <> "" And Right$(programDir, 1) <> "\" Then programDir = programDir & "\"
+	If dataDir <> "" And Right$(dataDir, 1) <> "\" Then dataDir = dataDir & "\"
+	Call stream.WriteText("Notes-Version: " & session.NotesVersion, EOL_CRLF)
+	Call stream.WriteText("Build: " & session.NotesBuildVersion, EOL_CRLF)
+	Call stream.WriteText("Plattform: " & session.Platform, EOL_CRLF)
+	Call stream.WriteText("NotesProgram (notes.ini): '" & programDir & "'", EOL_CRLF)
+	Call stream.WriteText("Directory (notes.ini): '" & dataDir & "'", EOL_CRLF)
+	
+	'--- xmldtd.dtd suchen ---
+	candidates(0) = programDir & "xmldtd.dtd"
+	candidates(1) = "C:\Program Files\HCL\Notes\xmldtd.dtd"
+	candidates(2) = "C:\Program Files (x86)\HCL\Notes\xmldtd.dtd"
+	candidates(3) = "C:\Program Files\IBM\Notes\xmldtd.dtd"
+	candidates(4) = "C:\Program Files (x86)\IBM\Notes\xmldtd.dtd"
+	dtdPath = ""
+	For i = 0 To 4
+		On Error Resume Next
+		fileName = ""
+		fileName = Dir$(candidates(i), 0)
+		On Error GoTo ErrHandler
+		If fileName <> "" Then
+			Call stream.WriteText("Suche DTD: " & candidates(i) & " -> GEFUNDEN", EOL_CRLF)
+		Else
+			Call stream.WriteText("Suche DTD: " & candidates(i) & " -> nicht da", EOL_CRLF)
+		End If
+		If fileName <> "" And dtdPath = "" Then dtdPath = candidates(i)
+	Next
+	
+	If dtdPath <> "" Then
+		On Error Resume Next
+		Kill outDir & "xmldtd.dtd"
+		Err = 0
+		FileCopy dtdPath, outDir & "xmldtd.dtd"
+		copyErr = Err
+		Err = 0
+		On Error GoTo ErrHandler
+		If copyErr = 0 Then
+			Call stream.WriteText("xmldtd.dtd kopiert nach " & outDir & "xmldtd.dtd", EOL_CRLF)
+		Else
+			Call stream.WriteText("Kopieren der xmldtd.dtd fehlgeschlagen, Fehler " & CStr(copyErr), EOL_CRLF)
+		End If
+	Else
+		Call stream.WriteText("xmldtd.dtd nicht gefunden. Bitte Pfad der Notes-Installation mitteilen.", EOL_CRLF)
+	End If
+	
+	'--- Weitere DTD-Dateien im Programmordner auflisten ---
+	If programDir <> "" Then
+		Call stream.WriteText("DTD-Dateien in " & programDir & ":", EOL_CRLF)
+		On Error Resume Next
+		fileName = Dir$(programDir & "*.dtd", 0)
+		While fileName <> ""
+			Call stream.WriteText("  " & fileName, EOL_CRLF)
+			fileName = Dir$()
+		Wend
+		Err = 0
+		On Error GoTo ErrHandler
+	End If
+	
+	'--- Eclipse-Log von Designer ---
+	logPath = dataDir & "workspace\.metadata\.log"
+	fileName = ""
+	On Error Resume Next
+	fileName = Dir$(logPath, 0)
+	Err = 0
+	On Error GoTo ErrHandler
+	If fileName <> "" Then
+		On Error Resume Next
+		Kill outDir & "designer_eclipse.log"
+		Err = 0
+		FileCopy logPath, outDir & "designer_eclipse.log"
+		copyErr = Err
+		Err = 0
+		On Error GoTo ErrHandler
+		If copyErr = 0 Then
+			Call stream.WriteText("Eclipse-Log kopiert nach " & outDir & "designer_eclipse.log", EOL_CRLF)
+		Else
+			Call stream.WriteText("Kopieren des Eclipse-Logs fehlgeschlagen, Fehler " & CStr(copyErr), EOL_CRLF)
+		End If
+	Else
+		Call stream.WriteText("Eclipse-Log nicht gefunden unter: " & logPath, EOL_CRLF)
+	End If
+	
+	Call stream.Close
+	MsgBox "Fertig. Bitte " & outDir & "Notes_Info.txt prüfen und die Dateien hochladen."
+	Exit Sub
+	
+ErrHandler:
+	MsgBox "Fehler " & Err & ": " & Error$ & " in Zeile " & Erl
+	Exit Sub
+End Sub]]></lotusscript></code>
+</agent>
+
+</database>
