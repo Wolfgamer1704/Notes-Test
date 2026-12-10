@@ -1,40 +1,46 @@
-<?xml version='1.0' encoding='utf-8'?>
-<note class='form' xmlns='http://www.lotus.com/dxl' version='12.0' maintenanceversion='2.2'
- replicaid='C1258EB400484E5D'>
-<noteinfo noteid='3d2' unid='218911417ED5F568C1258EC2004B11CF' sequence='7'>
-<created><datetime>20261203T143957,59+01</datetime></created>
-<modified><datetime>20261210T102613,50+01</datetime></modified>
-<revised><datetime>20261210T102613,49+01</datetime></revised>
-<lastaccessed><datetime>20261210T102613,49+01</datetime></lastaccessed>
-<addedtofile><datetime>20261203T143957,76+01</datetime></addedtofile></noteinfo>
-<updatedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></updatedby>
-<wassignedby><name>CN=Nico Zehnpfennig/OU=bau/O=nesselergruenzig</name></wassignedby>
-<item name='$Comment' sign='true'><text/></item>
-<item name='$HTMLCode' sign='true'>
-<rawitemdata type='1'>
+<?xml version="1.0" encoding="UTF-8"?>
+<note xmlns="http://www.lotus.com/dxl" class="form">
+<item name="$Comment" sign="true">
+<text/>
+</item>
+<item name="$HTMLCode" sign="true">
+<rawitemdata type="1">
 X/8QAAIADwAHAAAAAAAAAA==
-</rawitemdata></item>
-<item name='$TITLE'><text>Test-Form</text></item>
-<item name='$Info' sign='true'>
-<rawitemdata type='1'>
+</rawitemdata>
+</item>
+<item name="$TITLE">
+<text>Test-Form</text>
+</item>
+<item name="$Info" sign="true">
+<rawitemdata type="1">
 hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
-</rawitemdata></item>
-<item name='$Flags'><text/></item>
-<item name='$DesignerVersion'><text>8.5.3</text></item>
-<item name='$$ScriptName' summary='false' sign='true'><text>Test-Form</text></item>
-<item name='field1_test' placeholder='true'>
-<rawitemdata type='0'>
-</rawitemdata></item>
-<item name='field2_test' placeholder='true'>
-<rawitemdata type='0'>
-</rawitemdata></item>
-<item name='test3_swiper' placeholder='true'>
-<rawitemdata type='0'>
-</rawitemdata></item>
-<item name='$Fields'><textlist><text>test3_swiper</text><text>field2_test</text><text
->field1_test</text></textlist></item>
-<item name='$Body' sign='true'>
-<rawitemdata type='1'>
+</rawitemdata>
+</item>
+<item name="$Flags">
+<text/>
+</item>
+<item name="field1_test" placeholder="true">
+<rawitemdata type="0"/>
+</item>
+<item name="field2_test" placeholder="true">
+<rawitemdata type="0"/>
+</item>
+<item name="test3_swiper" placeholder="true">
+<rawitemdata type="0"/>
+</item>
+<item name="sollWeg" placeholder="true">
+<rawitemdata type="0"/>
+</item>
+<item name="$Fields">
+<textlist>
+<text>sollWeg</text>
+<text>test3_swiper</text>
+<text>field2_test</text>
+<text>field1_test</text>
+</textlist>
+</item>
+<item name="$Body" sign="true">
+<rawitemdata type="1">
 gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAABAAAAAJSHAAAAAAAAAAAAAAAAAQAAAAQAAACDBAEAhf8hAAEAAApIYWxsb28gZGll
 cyBpc3R6IGVpbiB0ZXN0AIECgwQBAIX/CAABAAAK3QYAAIr//v9QAAAAAAAAAAAAAAAAAAAAAAAA
@@ -48,10 +54,14 @@ AAAA3gYAAIr/hf8IAAEAAAqBAoMEAQCF/yQAAQAACkpldHp0IGVpbiBEcml0dGVzIGaBciBzd2lw
 ZXKBAoMEAQCF/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAHgAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv8wAIoAAAUAMAIA
 AAAAAAACAQAACgAAAAAAAAAADAAAAAAAdGVzdDNfc3dpcGVyYg4BAIQAAAAAAAAAAADeBgAAiv+F
-/wgAAQAACg==
-</rawitemdata></item>
-<item name='$V5ACTIONS' sign='true'>
-<rawitemdata type='1'>
+/wgAAQAACoECgwQBAIX/JwABAAAKRWluIHVuZ2V3b2xsdGVzIGZlbGQgbWl0IHN3aXBlcgCBAoME
+AQCF/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgA
+eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv8sAIoAAAUAMAIAAAAAAAAC
+AQAACgAAAAAAAAAABwAAAAAAc29sbFdlZwBiDgEAhAAAAAAAAAAAAN4GAACK/4X/CAABAAAK
+</rawitemdata>
+</item>
+<item name="$V5ACTIONS" sign="true">
+<rawitemdata type="1">
 vRw/AAAAAQABAAAAAQAAAAAAAAAAAAAACAACAHn/bAABAPDw8AABAAAAAAAJAAAAAAABAPDw8AAA
 AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAQAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -71,9 +81,10 @@ AF//EAACAAEABwAAAAAAAABf/xAAAgACAAcAAAAAAAAAX/8QAAIACwAHAAAAAAAAAF//EAACABQA
 BwAAAAAAAABf/xAAAgAJAAcAAAAAAAAAX/8QAAIACAAHAAAAAAAAAF//EAACAAoABwAAAAAAAABf
 /xAAAgADAAcAAAAAAAAAX/8QAAIABgAHAAAAAAAAAF//EAACAAcABwAAAAAAAABf/xAAAgAFAAcA
 AAAAAAAAX/8QAAIABAAHAAAAAAAAAA==
-</rawitemdata></item>
-<item name='$SCRIPTOBJ_0' sign='true'>
-<rawitemdata type='14'>
+</rawitemdata>
+</item>
+<item name="$SCRIPTOBJ_0" sign="true">
+<rawitemdata type="14">
 AQAAAkxTT0IDABQIZW4AAAQACAAwAAQAAAAQAjwBAAAAAAAArAC4AAAAAAAkAJwAGAA4AP//AABU
 AAAAAAAAAAIAAAAEAFgBAAAAAFgBWAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAABAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -100,5 +111,6 @@ AADwAfABAAAAAAAAAAABAAAAAwAAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwABAAAAAACMAAkCAAC4ABMAAAAAAQAA
 1QAAAAAAAAAEADQAAAAAAB0AABoMAFtIAUmcAMq4AKYaDQBHSAHL1QAAAFgBGg4AHRoSAH0QAZuA
 gAYHGhMAHQIAAAARABgAAAAAAP//AQADAAQAAAAHAKAACQAAARAACgAAAA==
-</rawitemdata></item></note>
-
+</rawitemdata>
+</item>
+</note>
